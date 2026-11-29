@@ -1,0 +1,19 @@
+
+# API
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+
+# RAG and Vector Database
+sentence-transformers
+chromadb
+pypdf
+numpy
+
+# LLM
+google-genai
+python-dotenv
+
+# Notebook
+scikit-learn
